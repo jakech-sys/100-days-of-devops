@@ -1,0 +1,68 @@
+# Local credentials and secret-bearing configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+id_ecdsa
+github_jakech
+.ssh/
+.aws/
+.kube/
+kubeconfig
+kubeconfig.*
+!kubeconfig.example
+secrets/
+*.vault-password
+.vault_pass
+
+# Terraform local state, caches and variable values
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+!*.tfvars.json.example
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+# Keep .terraform.lock.hcl in version control.
+
+# Python and tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Node dependencies and generated outputs
+node_modules/
+dist/
+build/
+
+# Local logs and temporary files
+*.log
+*.retry
+*.tmp
+*.swp
+*.bak
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
