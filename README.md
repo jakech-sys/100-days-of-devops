@@ -8,18 +8,19 @@ I am an MSIT student at Carnegie Mellon University Africa, pursuing infrastructu
 
 ## Challenge progress
 
-- **Start date:** December 15, 2026 (planned)
+- **Start date:** December 15, 2026
 - **Target completion:** March 24, 2027
-- **Completed:** 0 / 100
-- **Status:** Not started
+- **Attempted:** 1 / 100
+- **Completed:** 1 / 100
+- **Status:** In progress
 
 ## Lab index
 
 | Day | Lab | Domain | Status |
 | --- | --- | --- | --- |
-| 001 | [Linux user setup with a non-interactive shell](labs/day-001-linux-user-setup/README.md) | Linux / access control | Planned |
+| 001 | [Linux user setup with a non-interactive shell](labs/day-001-linux-user-setup/README.md) | Linux / access control | Completed — passed (100%) |
 
-The index will be updated as labs are completed and verified. Dates and topics may change based on the actual challenge.
+The index records attempted and completed labs, including failed validation. A lab is counted as completed only after its requirements are verified. Dates and topics may change based on the actual challenge.
 
 ## Workstation troubleshooting
 
@@ -41,7 +42,7 @@ See the [learning roadmap](docs/learning-roadmap.md) for independent project ide
 
 ## Documentation approach
 
-Each completed lab records the objective, environment, implementation, actual verification results, evidence, and engineering lessons. Relevant scripts and configurations are included when they add value. Failures and corrections are documented when they occur.
+Each attempted lab records the objective, environment, implementation, actual verification results, evidence, and engineering lessons. Relevant scripts and configurations are included when they add value. Failures and corrections are documented when they occur.
 
 - [Documentation standards](docs/documentation-standards.md)
 - [Daily lab template](templates/daily-lab.md)
@@ -50,4 +51,4 @@ Each completed lab records the objective, environment, implementation, actual ve
 
 ## Attribution
 
-The guided lab challenge is provided by KodeKloud. This repository is an independent learning portfolio, not an official KodeKloud repository. Documentation, reflections, and independent extensions are my own unless otherwise attributed. Lab completion does not imply production experience. Third-party content remains subject to its respective terms and licenses.
+The guided lab challenge is provided by KodeKloud. This repository is an independent learning portfolio, not an official KodeKloud repository. Documentation is based on my practical lab work, with AI-assisted explanations and editing. Independent extensions are identified separately. Lab completion does not imply production experience. Third-party content remains subject to its respective terms and licenses.
